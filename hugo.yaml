@@ -1,0 +1,24 @@
+baseURL: https://example.org/
+locale: en-us
+title: In Passing...
+theme: ["PaperMod"]
+menu:
+  main:
+    - identifier: "archive"
+      url: "/archives/"
+      name: "Archive"
+      layout: "archives"
+
+    - identifier: "about"
+      url: "/about/"
+      name: "About"
+      
+
+params:
+  homeInfoParams:
+    Title: Hi there ✨
+    Content: Welcome to my blog! This is the repository of a man you may have met in passing. Stay a while and read some of my thoughts, or just leave. Either way, I hope you enjoy your stay.
+  
+  socialIcons:
+    - name: "Instagram"
+      url: "https://www.instagram.com/marcusdasilva_209/"
