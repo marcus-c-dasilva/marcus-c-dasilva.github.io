@@ -24,4 +24,4 @@ I don't write on a strict schedule. Usually it happens in bursts—a line jotted
 
 When I'm not at a desk or working, I'm usually out on a morning run, working through a calisthenics session, tending to a couple of houseplants and a betta fish named Finn, or rereading a dog-eared paperback instead of scrolling.
 
-Nothing here is meant to be definitive. It's just a record of how I'm thinking right now—written in passing.
+Nothing here is meant to be definitive. It's just a record of how I'm thinking right now—written in passing. 
